@@ -4,7 +4,7 @@ I build **AI infrastructure at Juspay**. My inference gateway caches responses a
 
 I also build tools with the people who use them. For our Latin America team, I turned manual research across six fintech sources into an app that ranks opportunities.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/arnab-das-772b1220b/) · NYU Tandon · M.S. in Management of Technology
+**[Portfolio · arnabdas.dev](https://arnabdas.dev)** · [Connect on LinkedIn](https://www.linkedin.com/in/arnab-das-772b1220b/) · NYU Tandon · M.S. in Management of Technology
 
 ## Building Ambrose
 
