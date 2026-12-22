@@ -6,6 +6,12 @@ I also build tools with the people who use them. For our Latin America team, I t
 
 [Connect on LinkedIn](https://www.linkedin.com/in/arnab-das-772b1220b/) · NYU Tandon · M.S. in Management of Technology
 
+## Building Ambrose
+
+I’m building **Ambrose** with [Naman Tyagi](https://github.com/Namantyagi2727). Our first product, **[Open Prospect](https://github.com/ambrose-hq/OpenClay)**, is an open-source research spreadsheet for sales teams. It saves each fact with its source so teams can change their criteria, preview who qualifies and estimate the cost of missing research before they spend money.
+
+[Explore the 50-company example](https://github.com/ambrose-hq/OpenClay#try-the-sample) · The code lives under its working name, OpenClay.
+
 ## Hackathon wins
 
 **[Multiverse](https://github.com/arnabdas1999/lakebase-multiverse) · Databricks × Minerva**  
