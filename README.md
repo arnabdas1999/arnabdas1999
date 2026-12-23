@@ -20,6 +20,9 @@ I built a [simulation engine](https://github.com/arnabdas1999/lakebase-multivers
 **[Elsewhere](https://github.com/ssachis/ElseWhere) · You.com Ground Truth**  
 Our map helps founders find companies that tried their idea in another industry. I added keyboard navigation and kept industry labels visible as users explored the evidence. [Watch the demo](https://youtu.be/t6nW4qDTuVg)
 
+**[Slate](https://github.com/sheetalj2205/slate) · OVO Hack 48, “Get the creator’s yes” track**  
+Our workspace helps talent managers turn creators’ replies into confirmed bookings. I built the creator’s mobile offer flow and made it possible to book anyone who said yes while others were still deciding. [See it on Devpost](https://devpost.com/software/slate-u8lprx)
+
 ## Explore the code
 
 **[Cascade](https://github.com/arnabdas1999/cascade)** · `Java 21` `Spring Boot` `PostgreSQL`  
@@ -31,4 +34,4 @@ Our [replay engine](https://github.com/arnabdas1999/TrustGate/blob/main/search/e
 **[Envoy](https://github.com/arnabdas1999/envoy)** · `TypeScript` `Node.js` `Next.js`  
 I built a CLI and web app for sharing environment variables. The [CLI encrypts values locally](https://github.com/arnabdas1999/envoy/blob/main/envoy-cli/src/crypto.ts), and version checks catch conflicting edits.
 
-**Team projects** · [Chosen](https://github.com/fayerman-source/chosen) shopping simulation · [Slate](https://github.com/sheetalj2205/slate) mobile offer flow · [Veritas](https://github.com/Namantyagi2727/veritas) 3D simulation
+**Team projects** · [Chosen](https://github.com/fayerman-source/chosen) shopping simulation · [Veritas](https://github.com/Namantyagi2727/veritas) 3D simulation
